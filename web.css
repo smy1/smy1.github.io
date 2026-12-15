@@ -41,7 +41,7 @@ ul.nav {
   padding: 15px;
 }
 .nav li a.active {
-  background-color: #FFDAB9; /* peach puff */
+  background-color: #ffe7f2; /* #FFDAB9 peach puff */
   padding: 15px;
 }
 .nav li a:hover:not(.active) {
