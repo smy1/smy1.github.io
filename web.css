@@ -41,11 +41,11 @@ ul.nav {
   padding: 15px;
 }
 .nav li a.active {
-  background-color: #ffe7f2; /* #FFDAB9 peach puff */
+  background-color: #FFE4E1; /* #FFDAB9 peach puff */
   padding: 15px;
 }
 .nav li a:hover:not(.active) {
-  background-color: #FFE4E1; /* misty rose */
+  background-color: #ffe7f2; /* misty rose */
   padding: 15px;
 }
 
@@ -61,7 +61,7 @@ ul.nav {
 }
 
 #myCV:hover {
-  background-color: #FFE4E1; /* misty rose */
+  background-color: #ffe7f2; /* misty rose */
   padding: 15px;
 }
 
