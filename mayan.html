@@ -1,0 +1,364 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="web.css">
+  <script src="web.js"></script>
+  <title>Junajpu and Xbalamke | Cognitive Science Workshop</title>
+
+  <style>
+    /* Workshop title */
+    .workshop-title {
+      text-align: center;
+      margin: 20px auto;
+    }
+
+    /* Logo and Long Count */
+    .workshop-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 20px 0;
+      gap: 20px;
+    }
+
+    .workshop-logo {
+      width: 110px;
+      height: auto;
+    }
+
+    .longcount-box {
+      text-align: right;
+      font-size: 16px;
+    }
+
+    .longcount-box p {
+      font-size: 15px;
+      margin: 5px 0;
+    }
+
+    /* Introduction */
+    .workshop-intro {
+      width: 100%;
+      padding: 20px;
+      margin: 25px auto;
+      border: 1px solid black;
+    }
+
+    /* Story cards */
+    .story-card {
+      border: 1px solid black;
+      padding: 15px;
+      margin: 25px auto;
+      width: 90%;
+    }
+
+    .story-card summary {
+      cursor: pointer;
+      font-size: 20px;
+      font-weight: bold;
+      padding: 5px;
+    }
+
+    .story-content {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+      margin-top: 15px;
+    }
+
+    .story-image {
+      width: 180px;
+      min-width: 180px;
+      height: 140px;
+      border: 1px dashed grey;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    .story-description {
+      flex: 1;
+    }
+
+    .story-description p {
+      font-size: 17px;
+    }
+
+    .story-links {
+      margin-top: 15px;
+    }
+
+    .story-links details {
+      margin: 10px 0;
+    }
+
+    .story-links summary {
+      font-size: 16px;
+      font-weight: normal;
+      text-decoration: underline;
+      display: inline-block;
+    }
+
+    .story-links p {
+      font-size: 16px;
+      margin: 10px 0;
+    }
+
+    .raw-link {
+      font-size: 16px;
+      margin: 10px 0;
+    }
+
+    @media screen and (max-width: 650px) {
+      .workshop-top {
+        flex-direction: column;
+      }
+
+      .longcount-box {
+        text-align: center;
+      }
+
+      .story-content {
+        flex-direction: column;
+      }
+
+      .story-image {
+        width: 100%;
+      }
+
+      .story-card {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body onload="mayan()">
+
+  <!-- Navigation -->
+  <ul class="nav">
+    <li><a href="./index.html">Home</a></li>
+    <li><a href="./research.html">Research</a></li>
+    <li><a href="./publications.html">Publications</a></li>
+    <button onclick="getCV()" id="myCV" title="showcv">CV</button>
+    <li><a href="./side.html" class="active">Resources</a></li>
+  </ul>
+
+  <main>
+  <div class="whole">
+
+    <h1 class="workshop-title">
+      The Cognitive Science behind the Adventures of
+      <i>Junajpu and Xbalamke</i>
+    </h1>
+
+    <!-- Logo and Mayan Long Count -->
+    <div class="workshop-top">
+
+      <img src="./pic/csm_logo.png"
+           alt="Cognitive Science and Maya project logo"
+           class="workshop-logo">
+
+      <div class="longcount-box">
+        <p id="longcount">Today's Mayan Long Count</p>
+        <p>For more information, see
+          <a href="./side.html#longcount">here</a>.
+        </p>
+      </div>
+
+    </div>
+
+    <!-- Workshop introduction -->
+    <div class="workshop-intro">
+      <p>
+        In 2024, I secured funding from the Cognitive Science Society
+        to conduct an outreach activity together with a Mayan PhD student,
+        Alex Socop. In our online workshop, we introduced four cognitive
+        science topics (Neuroscience, Cognitive Psychology, Comparative
+        Psychology and Developmental Psychology) to Indigenous communities
+        in Guatemala using stories from <i>Popol Wuj</i>.
+      </p>
+    </div>
+
+    <!-- Story 1 -->
+    <div class="story-card">
+
+      <details>
+        <summary>Story 1: [Story title]</summary>
+
+        <div class="story-content">
+
+          <div class="story-image">
+            Image placeholder
+          </div>
+
+          <div class="story-description">
+            <p>
+              A short introduction to this story and its significance.
+              Replace this text with your own description.
+            </p>
+
+            <div class="story-links">
+
+              <details>
+                <summary>Read the story</summary>
+                <p>
+                  [Insert the story or a relevant passage here.]
+                </p>
+              </details>
+
+              <details>
+                <summary>Explore the science</summary>
+                <p>
+                  [Explain the cognitive science topic and how it connects
+                  to the story.]
+                </p>
+              </details>
+
+              <details>
+                <summary>Food for thought</summary>
+                <p>
+                  [Insert questions for visitors to consider.]
+                </p>
+              </details>
+
+              <p class="raw-link">
+                <a href="https://github.com/smy1/cogsci-maya"
+                   target="_blank">Raw materials</a>
+              </p>
+
+            </div>
+          </div>
+        </div>
+      </details>
+    </div>
+
+    <!-- Story 2 -->
+    <div class="story-card">
+
+      <details>
+        <summary>Story 2: [Story title]</summary>
+
+        <div class="story-content">
+
+          <div class="story-image">
+            Image placeholder
+          </div>
+
+          <div class="story-description">
+            <p>
+              A short introduction to this story and its significance.
+            </p>
+
+            <div class="story-links">
+
+              <details>
+                <summary>Read the story</summary>
+                <p>[Insert the story or a relevant passage here.]</p>
+              </details>
+
+              <details>
+                <summary>Explore the science</summary>
+                <p>[Insert the cognitive science explanation here.]</p>
+              </details>
+
+              <details>
+                <summary>Food for thought</summary>
+                <p>[Insert questions for visitors to consider.]</p>
+              </details>
+
+              <p class="raw-link">
+                <a href="https://github.com/smy1/cogsci-maya"
+                   target="_blank">Raw materials</a>
+              </p>
+
+            </div>
+          </div>
+        </div>
+      </details>
+    </div>
+
+    <!-- Story 3 -->
+    <div class="story-card">
+
+      <details>
+        <summary>Story 3: [Story title]</summary>
+
+        <div class="story-content">
+
+          <div class="story-image">
+            Image placeholder
+          </div>
+
+          <div class="story-description">
+            <p>
+              A short introduction to this story and its significance.
+            </p>
+
+            <div class="story-links">
+
+              <details>
+                <summary>Read the story</summary>
+                <p>[Insert the story or a relevant passage here.]</p>
+              </details>
+
+              <details>
+                <summary>Explore the science</summary>
+                <p>[Insert the cognitive science explanation here.]</p>
+              </details>
+
+              <details>
+                <summary>Food for thought</summary>
+                <p>[Insert questions for visitors to consider.]</p>
+              </details>
+
+              <p class="raw-link">
+                <a href="https://github.com/smy1/cogsci-maya"
+                   target="_blank">Raw materials</a>
+              </p>
+
+            </div>
+          </div>
+        </div>
+      </details>
+    </div>
+
+  </div>
+  </main>
+
+  <!-- Footer -->
+  <div class="footer">
+    <button onclick="topFunction()" id="myBtn" title="Go to top">Top</button>
+
+    <div class="grid-container">
+      <div class="grid-item">
+        <ul class="pub">
+          <li><b>Email</b>: mysia@pku.edu.cn</li>
+          <li><b>Links</b>:
+            <a href="https://orcid.org/0000-0001-8180-8164" target="_blank">
+              <img src="./pic/icon_orcid.png" alt="ORCID" width="20">
+            </a>
+            <a href="https://www.researchgate.net/profile/Ming-Yean-Sia" target="_blank">
+              <img src="./pic/icon_rg.png" alt="ResearchGate" width="20">
+            </a>
+            <a href="https://scholar.google.com/citations?user=19xpbPUAAAAJ" target="_blank">
+              <img src="./pic/icon_goog.png" alt="Google Scholar" width="20">
+            </a>
+            <a href="https://osf.io/j5ea7" target="_blank">
+              <img src="./pic/icon_osf.png" alt="OSF" width="20">
+            </a>
+            <a href="https://github.com/smy1" target="_blank">
+              <img src="./pic/icon_git.png" alt="GitHub" width="20">
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
