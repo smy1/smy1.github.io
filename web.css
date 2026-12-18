@@ -133,10 +133,13 @@ body {
 /* Style lists without bullet points (for publication) */
 ul.pub {
   list-style-type: none;
-  font-size: 18px;
   padding: 0px;
   text-indent: -30px; /* Moves the first line 30px to the left */
   padding-left: 30px; /* Shifts the entire paragraph 30px to the right */
+}
+
+ul.pub li{
+  font-size: 16px;
 }
 
 /* Style the footer */
