@@ -5,68 +5,61 @@ title: smy-home
 <!--repo must be kept public-->
 {% include head.html %}
 <body>
-
-    <ul class="nav">
-      <li><a class="active" href="./index.html">Home</a></li>
-      <li><a href="./research.html">Research</a></li>
-      <li><a href="./publications.html">Publications</a></li>
-      <button onclick="getCV()" id="myCV" title="showcv">CV</button>
-      <li><a href="./side.html">Side projects</a></li>
-    </ul>
-
-  <main>
-   <div class="whole">
-    <br>
-    <p style="font-size: 35px; margin-bottom: 0;">Sia Ming Yean</p>
-    <div class="row">
-      <div class="column side">
-        <br>
-        <img src="./pic/smy.jpg" alt="smy" width="200" height=auto style="display:block; margin:auto;">
-        <p style="font-size: 14px"><i>Sia</i> is my family name and it's also how I introduce myself to others.</p>
-        <br>
-        <br>
-        <br>
-        <img src="./pic/hmet.jpg" alt="hmet" width="200" height=auto style="display:block; margin:auto;">
-        <p style="font-size: 14px;">One of the coolest tools that I have used in my research — 
-          head-mounted eye-tracker (the one that Teddy is wearing).</p>
-      </div>
-      
-      <div class="column main">
-        <h2>About me</h2>
-        <p>I am a developmental psychologist interested in curiosity and learning in young children. I am currently 
-          a post-doctoral researcher at Peking University, where I work with 
-          <a href="https://ranwei-devpsy.github.io/" target="_blank">Prof. Ran Wei</a>
-          on AI-based interventions designed to improve children's narrative skills. I completed my PhD at the University of Nottingham 
-          (Malaysia Campus) under the supervision of 
-          <a href="https://www.sv.uio.no/psi/english/people/academic/julienma/" target="_blank">Prof. Julien Mayor</a>,
-          examining children's word learning strategies. Following my PhD, I worked as a post-doctoral researcher at 
-          the University of Göttingen in Germany with 
-          <a href="https://scholar.google.com/citations?user=TWJSScEAAAAJ&hl=en" target="_blank">Prof. Nivedita Mani</a>
-          and later at National Taiwan Normal University with 
-          <a href=#">Prof. Shinmin Wang</a>. 
-        </p>
-        <br><br>
-        <h2>From story time to research</h2>
-        <p>When I was very young, my father told me many stories to keep me entertained, which sparked my early interest 
-          in books and reading. Once I started school, I would search the house for storybooks to read on my own. 
-          These early experiences gradually developed into a sustained interest in early language acquisition, where 
-          I study language learning in children, with a particular focus in how children choose what information to learn 
-          and how different interaction contexts shape their learning.
-        </p>
-        <br><br>
-        <h2>Fun fact</h2>
-        <p>I speak five languages: Cantonese (native), English (fluent), Mandarin (fluent), Malay (fluent), 
-          and German (functional).</p>
-      </div>
-    </div>
+{% include header.html %}
+    <main>
+        <div class="whole">
+               
+            <br>
+            <p style="font-size: 35px; margin-bottom: 0;">Sia Ming Yean</p>
+            <div class="row">
+              <div class="column side">
+                <br>
+                <img src="./pic/smy.jpg" alt="smy" width="200" height=auto style="display:block; margin:auto;">
+                <p style="font-size: 14px"><i>Sia</i> is my family name and it's also how I introduce myself to others.</p>
+                <br>
+                <br>
+                <br>
+                <img src="./pic/hmet.jpg" alt="hmet" width="200" height=auto style="display:block; margin:auto;">
+                <p style="font-size: 14px;">One of the coolest tools that I have used in my research — 
+                  head-mounted eye-tracker (the one that Teddy is wearing).</p>
+              </div>
+              
+              <div class="column main">
+                <h2>About me</h2>
+                <p>I am a developmental psychologist interested in curiosity and learning in young children. I am currently 
+                  a post-doctoral researcher at Peking University, where I work with 
+                  <a href="https://ranwei-devpsy.github.io/" target="_blank">Prof. Ran Wei</a>
+                  on AI-based interventions designed to improve children's narrative skills. I completed my PhD at the University of Nottingham 
+                  (Malaysia Campus) under the supervision of 
+                  <a href="https://www.sv.uio.no/psi/english/people/academic/julienma/" target="_blank">Prof. Julien Mayor</a>,
+                  examining children's word learning strategies. Following my PhD, I worked as a post-doctoral researcher at 
+                  the University of Göttingen in Germany with 
+                  <a href="https://scholar.google.com/citations?user=TWJSScEAAAAJ&hl=en" target="_blank">Prof. Nivedita Mani</a>
+                  and later at National Taiwan Normal University with 
+                  <a href=#">Prof. Shinmin Wang</a>. 
+                </p>
+                <br><br>
+                <h2>From story time to research</h2>
+                <p>When I was very young, my father told me many stories to keep me entertained, which sparked my early interest 
+                  in books and reading. Once I started school, I would search the house for storybooks to read on my own. 
+                  These early experiences gradually developed into a sustained interest in early language acquisition, where 
+                  I study language learning in children, with a particular focus in how children choose what information to learn 
+                  and how different interaction contexts shape their learning.
+                </p>
+                <br><br>
+                <h2>Fun fact</h2>
+                <p>I speak five languages: Cantonese (native), English (fluent), Mandarin (fluent), Malay (fluent), 
+                  and German (functional).</p>
+              </div>
+            </div>
 
 <!--div class="grid-item">
   <p style="text-align: center; font-size: 15px; line-height: 1.4;" id="longcount">Mayan long count</p>
   <p style="text-align: center; font-size: 13px; line-height: 1.1;">Get the <a href="https://github.com/alexsocop/LongCount/blob/main/hoy.html" target="_blank">desktop version</a> of the long count.</p>
 </div-->
 
-  </div>
-  </main>
+        </div>
+    </main>
 {% include footer.html %}
 </body>
 </html>
