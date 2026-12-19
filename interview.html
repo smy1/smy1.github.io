@@ -1,3 +1,6 @@
+---
+title: smy-interview-preparation
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,15 +10,8 @@
   <title>smy-interview-preparation</title>
 </head>
 
-<!--body onload="mayan()"-->
 <body>
-  <ul class="nav">
-    <li><a href="./index.html">Home</a></li>
-    <li><a href="./research.html">Research</a></li>
-    <li><a href="./publications.html">Publications</a></li>
-    <button onclick="getCV()" id="myCV" title="showcv">CV</button>
-    <li><a href="./side.html" class="active">Side projects</a></li>
-  </ul>
+{% include header.html %}
 
   <main>
   <div class="whole">
@@ -80,7 +76,6 @@
           they can assess your work themselves. You can also mention other papers that are being finalised.</i>”
       </li>
     </ol>
-    <!--p><a href="#top">Back to contents</a></p-->
     
     <br>
     <h2 id="personal">2. Personal Questions</h2>
@@ -108,7 +103,6 @@
       <li style="font-size: 18px;">What are your strengths and weaknesses? **</li>
       <li style="font-size: 18px;">Do you have any concerns that would make you hesitate to accept this position if it were offered to you?</li>      
     </ol>
-    <!--p><a href="#top">Back to contents</a></p-->
 
     <br>
     <h2 id="research-fit">3. Research and Programme Fit</h2>
@@ -140,8 +134,6 @@
         in interdisciplinary collaboration? **</li> 
       <li style="font-size: 18px;">We are keen to develop collaborations between departments. What opportunities for multidisciplinary work does your research offer?</li> 
       <li style="font-size: 18px;">What would you do on the first day of the job?</li> 
-    </ol>
-    <!--p><a href="#top">Back to contents</a></p-->
 
     <br>
     <h2 id="theoretical">4. Theoretical Knowledge</h2>
@@ -152,7 +144,6 @@
       <li style="font-size: 18px;">Can you discuss a recent paper that either really inspires you or that you really did not like, and explain why? **</li>
       <li style="font-size: 18px;">Who are the key researchers in your area? How does your work compare with theirs? </li>
     </ol>
-    <!--p><a href="#top">Back to contents</a></p-->
 
     <br>
     <h2 id="methodology">5. Research Skills and Methodology</h2>
@@ -172,7 +163,6 @@
       <li style="font-size: 18px;">If your current funding application is unsuccessful, what alternatives do you have in mind? </li>
       <li style="font-size: 18px;">How would you convince a funding body that they should fund your research rather than one of the other hundreds of proposals they receive?</li> 
     </ol>
-    <!--p><a href="#top">Back to contents</a></p-->
 
     <br>
     <h2 id="miscellaneous">6. Miscellaneous Questions</h2>
@@ -207,7 +197,6 @@
       <li style="font-size: 18px;">What committee work have you done, and what challenges has it presented? </li>
       <li style="font-size: 18px;">How would you contribute to the administration of the department? </li>
     </ol>
-    <!--p><a href="#top">Back to contents</a></p-->
 
     <br>
     <h2 id="questions">7. Questions for Interviewers</h2>
@@ -238,30 +227,9 @@
       <li style="font-size: 18px;">What do you see as the major challenges for your department/University over the next 5 years?</li>
       <li style="font-size: 18px;">What do you like about working for this department/University?</li>
     </ol>
-    <!--p><a href="#top"></a></p-->
   </div>
   </main>
 
-    <div class="footer">
-    <button onclick="topFunction()" id="myBtn" title="Go to top">Top</button>
-    <div class="grid-container">
-      <div class="grid-item">
-        <ul class="pub">
-          <li><b>Email</b>: mysia@pku.edu.cn</li>
-          <li><b>Links</b>: <!--a href="https://twitter.com/MYSia05381231" target="_blank"><img src="./pic/icon_twitter.png" alt="Twitter" width="20" height=auto></a-->  
-            <a href="https://orcid.org/0000-0001-8180-8164" target="_blank"><img src="./pic/icon_orcid.png" alt="ORCID" width="20" height=auto></a>  
-            <a href="https://www.researchgate.net/profile/Ming-Yean-Sia" target="_blank"><img src="./pic/icon_rg.png" alt="ResearchGate" width="20" height=auto></a>  
-            <a href="https://scholar.google.com/citations?user=19xpbPUAAAAJ" target="_blank"><img src="./pic/icon_goog.png" alt="GoogleScholar" width="20" height=auto></a>  
-            <a href="https://osf.io/j5ea7" target="_blank"><img src="./pic/icon_osf.png" alt="OSF" width="20" height=auto></a>  
-            <a href="https://github.com/smy1" target="_blank"><img src="./pic/icon_git.png" alt="GitHub" width="20" height=auto></a>
-          </li>
-        </ul>
-      </div>
-      <!--div class="grid-item">
-        <p style="text-align: center; font-size: 15px; line-height: 1.4;" id="longcount">Mayan long count</p>
-        <p style="text-align: center; font-size: 13px; line-height: 1.1;">Get the <a href="https://github.com/alexsocop/LongCount/blob/main/hoy.html" target="_blank">desktop version</a> of the long count.</p>
-      </div-->
-    </div>
-  </div>
+{% include footer.html %}
 </body>
 </html>
