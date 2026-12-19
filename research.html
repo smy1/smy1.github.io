@@ -1,13 +1,9 @@
+---
+title: smy-research
+---
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <link rel="stylesheet" href="web.css">
-  <script src="web.js"></script>
-  <title>smy-research</title>
-</head>
-  
-<!--body onload="mayan()"-->
+{% include head.html %}
+
 <body>
     <ul class="nav">
       <li><a href="./index.html">Home</a></li>
@@ -84,29 +80,9 @@
           </p>
         </div>
       </div>
-    </div>
-  </main>
 
-  <div class="footer">
-    <button onclick="topFunction()" id="myBtn" title="Go to top">Top</button>
-    <div class="grid-container">
-      <div class="grid-item">
-        <ul class="pub">
-          <li><b>Email</b>: mysia@pku.edu.cn</li>
-          <li><b>Links</b>: <!--a href="https://twitter.com/MYSia05381231" target="_blank"><img src="./pic/icon_twitter.png" alt="Twitter" width="20" height=auto></a-->  
-            <a href="https://orcid.org/0000-0001-8180-8164" target="_blank"><img src="./pic/icon_orcid.png" alt="ORCID" width="20" height=auto></a>  
-            <a href="https://www.researchgate.net/profile/Ming-Yean-Sia" target="_blank"><img src="./pic/icon_rg.png" alt="ResearchGate" width="20" height=auto></a>  
-            <a href="https://scholar.google.com/citations?user=19xpbPUAAAAJ" target="_blank"><img src="./pic/icon_goog.png" alt="GoogleScholar" width="20" height=auto></a>  
-            <a href="https://osf.io/j5ea7" target="_blank"><img src="./pic/icon_osf.png" alt="OSF" width="20" height=auto></a>  
-            <a href="https://github.com/smy1" target="_blank"><img src="./pic/icon_git.png" alt="GitHub" width="20" height=auto></a>
-          </li>
-        </ul>
-      </div>
-      <!--div class="grid-item">
-        <p style="text-align: center; font-size: 15px; line-height: 1.4;" id="longcount">Mayan long count</p>
-        <p style="text-align: center; font-size: 13px; line-height: 1.1;">Get the <a href="https://github.com/alexsocop/LongCount/blob/main/hoy.html" target="_blank">desktop version</a> of the long count.</p>
-      </div-->
-    </div>
   </div>
+  </main>
+{% include footer.html %}
 </body>
 </html>
