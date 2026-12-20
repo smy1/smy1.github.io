@@ -171,11 +171,8 @@ ul.pub li{
 }
 
 details summary {
-    display: flex;
-    align-items: center;
+    display: list-item;
     cursor: pointer;
+    line-height: 1.5;
+    vertical-align: baseline;
 }
-      .story-card {
-        width: 100%;
-      }
-    }
