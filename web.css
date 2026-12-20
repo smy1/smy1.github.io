@@ -169,10 +169,16 @@ ul.pub li{
   font-size: 13px; 
   line-height: 1.2;
 }
-
+/* 
 details summary {
     display: list-item;
     cursor: pointer;
     line-height: 1.5;
     vertical-align: baseline;
+}
+*/
+details summary {
+    display: flex;
+    cursor: pointer;
+  vertical-align: baseline;
 }
