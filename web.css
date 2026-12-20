@@ -169,3 +169,10 @@ ul.pub li{
   font-size: 13px; 
   line-height: 1.2;
 }
+
+details summary {
+    margin: 0;
+    display: list-item;
+    text-align: left;
+    line-height: 1.3;
+}
