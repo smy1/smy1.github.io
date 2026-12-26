@@ -38,11 +38,11 @@ ul.nav {
 .nav li {
   display: inline-block;
   font-size: 25px;
-  padding: 15px;
+  padding: 7px;
 }
 .nav li a {
   display: inline-block;
-  padding: 15px;
+  padding: 7px;
 }
 .nav li a.active {
   background-color: #FFE4E1; /* #FFDAB9 peach puff */
@@ -58,13 +58,13 @@ ul.nav {
   text-decoration: underline;
   color: blue;
   background-color: #FFF0F5; /* same as header */
-  padding: 15px;
+  padding: 7px;
   font-size: 25px;
 }
 
 #myCV:hover {
   background-color: #ffe7f2; /* misty rose */
-  padding: 15px;
+  padding: 7px;
 }
 
 /* Style a scroll-up button at the bottom right corner */
